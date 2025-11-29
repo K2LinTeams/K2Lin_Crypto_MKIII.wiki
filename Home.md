@@ -19,7 +19,7 @@ K2Lin Crypto MKIII is a secure communication and digital camouflage system. This
 ## 🚀 Quick Links
 
 *   **GitHub Repository**: [CRYPTO 3](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII)
-*   **Issues**: Report bugs or request features [here](../../issues).
+*   **Issues**: Report bugs or request features [here](../issues).
 
 ---
 
