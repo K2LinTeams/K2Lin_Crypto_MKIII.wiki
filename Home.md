@@ -5,14 +5,14 @@ K2Lin Crypto MKIII is a secure communication and digital camouflage system. This
 ## 📚 Documentation / 文档
 
 ### 🇬🇧 English
-*   [**Home**](Home.md)
-*   [**User Manual**](User-Manual.md): Detailed guide on how to use the Vault, Identity, and Mimic features.
-*   [**Technical Specifications**](Technical-Specs.md): Deep dive into the cryptographic algorithms and steganography methods used.
+*   [**Home**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki)
+*   [**User Manual**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki/User-Manual): Detailed guide on how to use the Vault, Identity, and Mimic features.
+*   [**Technical Specifications**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki/Technical-Specs): Deep dive into the cryptographic algorithms and steganography methods used.
 
 ### 🇨🇳 中文 (Chinese)
-*   [**首页 (Home)**](Home-CN.md)
-*   [**用户手册 (User Manual)**](User-Manual-CN.md): 关于加密库、身份和伪装功能的详细使用指南。
-*   [**技术规格 (Technical Specs)**](Technical-Specs-CN.md): 深入解析本项目使用的加密算法和隐写术方法。
+*   [**首页 (Home)**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki/Home-CN)
+*   [**用户手册 (User Manual)**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki/User-Manual-CN): 关于加密库、身份和伪装功能的详细使用指南。
+*   [**技术规格 (Technical Specs)**](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII/wiki/Technical-Specs-CN): 深入解析本项目使用的加密算法和隐写术方法。
 
 ---
 
