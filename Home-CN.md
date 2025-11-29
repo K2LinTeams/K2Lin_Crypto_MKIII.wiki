@@ -19,7 +19,7 @@ K2Lin Crypto MKIII 是一个安全通信和数字伪装系统。本维基文档�
 ## 🚀 快速链接
 
 *   **GitHub 仓库**: [CRYPTO 3](https://github.com/K2LinTeams/K2Lin_Crypto_MKIII)
-*   **问题反馈**:在此处报告 Bug 或请求新功能 [issues](../../issues)。
+*   **问题反馈**:在此处报告 Bug 或请求新功能 [issues](../issues)。
 
 ---
 
